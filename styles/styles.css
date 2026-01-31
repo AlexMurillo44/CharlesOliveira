@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #222;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    padding: 10px 20px;
+    color: #DDAC17;
+    font-style: italic;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #009C3B;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav ul li a:hover {
+    background-color: #34495e;
+    color: #fff;
+}
+
+main {
+    padding: 30px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #009C3B;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#intro, #carrera, #peleas, #logros {
+    text-align: justify;
+    font-size: 18px;
+    line-height: 28px;
+    color: #333;
+}
+
+#fhome {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* CARRERA */
+#carrera {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 30px auto;
+}
+
+#fcarrera {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 20px auto 0;
+    border-radius: 8px;
+}
+
+/* PELEAS */
+.pelea {
+    margin-bottom: 25px;
+}
+
+.pelea iframe {
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 6px;
+}
+
+.pelea p {
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+}
+
+/* LOGRS */
+#patrimonio {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 30px auto;
+}
+
+#perfil {
+    margin-bottom: 20px;
+}
+
+#fpatrimonio img {
+    display: block;
+    max-width: 35%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+.subtitulo h3 {
+    font-size: 22px;
+    color: blue;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#logros {
+    background: #f8f9fa;
+    padding: 15px;
+    border-left: 5px solid blue;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 26px;
+}
+
+#patrimonio iframe {
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
